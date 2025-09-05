@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho de Compras</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .carrinho {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .carrinho h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #111;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    table th, table td {
+      border-bottom: 1px solid #ddd;
+      padding: 12px;
+      text-align: center;
+    }
+
+    table th {
+      background: #f0f0f0;
+    }
+
+    input[type="number"] {
+      width: 60px;
+      padding: 5px;
+      text-align: center;
+    }
+
+    .total {
+      text-align: right;
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .btn-finalizar {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      background: #111;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn-finalizar:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Área de Compras</h1>
+  </header>
+
+  <section class="carrinho">
+    <h2>Carrinho de Compras</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Preço</th>
+          <th>Quantidade</th>
+          <th>Subtotal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Camisa Social Masculina</td>
+          <td class="preco">170.00</td>
+          <td><input type="number" value="1" min="1" class="qtd"></td>
+          <td class="subtotal">79.90</td>
+        </tr>
+        <tr>
+          <td>Vestido Floral Casual</td>
+          <td class="preco">120.00</td>
+          <td><input type="number" value="2" min="1" class="qtd"></td>
+          <td class="subtotal">259.80</td>
+        </tr>
+        <tr>
+          <td>Tênis Casual Feminino</td>
+          <td class="preco">250.00</td>
+          <td><input type="number" value="1" min="1" class="qtd"></td>
+          <td class="subtotal">249.90</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="total">Total: R$ <span id="total">589.60</span></div>
+    <button class="btn-finalizar">Finalizar Compra</button>
+  </section>
+
+  <script>
+    function atualizarCarrinho() {
+      let linhas = document.querySelectorAll("tbody tr");
+      let total = 0;
+
+      linhas.forEach(linha => {
+        let preco = parseFloat(linha.querySelector(".preco").innerText);
+        let qtd = parseInt(linha.querySelector(".qtd").value);
+        let subtotal = preco * qtd;
+        linha.querySelector(".subtotal").innerText = subtotal.toFixed(2);
+        total += subtotal;
+      });
+
+      document.getElementById("total").innerText = total.toFixed(2);
+    }
+
+    document.querySelectorAll(".qtd").forEach(input => {
+      input.addEventListener("change", atualizarCarrinho);
+    });
+  </script>
+</body>
+</html>

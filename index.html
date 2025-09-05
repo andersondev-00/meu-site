@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja de Roupas Simples</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5em;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 1em;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .banner {
+      background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd47') no-repeat center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    .produtos {
+      padding: 40px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .produto {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .produto img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+
+    .produto h3 {
+      margin: 10px 0 5px;
+    }
+
+    .produto p {
+      color: #666;
+    }
+
+    .produto button {
+      margin-top: 10px;
+      background: #111;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .produto button:hover {
+      background: #444;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>A7 Modas</h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="contato.html">Contato</a>
+      <a href="carrinho.html">Carrinho</a>
+    </nav>
+  </header>
+
+ 
+  
+
+
+  <section class="produtos">
+    <div class="produto">
+      <img src="camisa_social_masculina_manga_longa_preta_299_1_f85ead98da9aa56f92b8afceccfc5939.webp" alt="Camisa">
+      <h3>Camisa Social Masculina</h3>
+      <p>R$ 79,90</p>
+      <button>Comprar</button>
+    </div>
+    <div class="produto">
+      <img src="0415bc12808db2a1cad9eb5191b9659d.jpg" alt="Vestido">
+      <h3>Vestido Floral Casual</h3>
+      <p>R$ 120,00</p>
+      <button>Comprar</button>
+    </div>
+    <div class="produto">
+      <img src="jeans-loka-jaqueta-masculina-sarja-azul-marinho-jeans-loka-5131-93201741-1-zoom.webp" alt="Jaqueta">
+      <h3>Jaqueta Jeans Masculina</h3>
+      <p>R$ 199,90</p>
+      <button>Comprar</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 - Loja de Roupas | WhatsApp: (22) 93542-7890
+  </footer>
+</body>
+</html>

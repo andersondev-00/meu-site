@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Produtos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .catalogo {
+      padding: 40px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .produto {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .produto:hover {
+      transform: scale(1.03);
+    }
+
+    .produto img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+
+    .produto h3 {
+      margin: 10px 0 5px;
+    }
+
+    .produto p {
+      font-weight: bold;
+      color: #111;
+      margin: 5px 0;
+    }
+
+    .produto button {
+      margin-top: 10px;
+      background: #111;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .produto button:hover {
+      background: #444;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Catálogo de Produtos</h1>
+  </header>
+
+  <section class="catalogo">
+    <div class="produto">
+      <img src="camisa_polo_masculina_basica_de_algodao_varias_cores_777_1_b19c9ed48b853284a80359fd570f6e63.webp" alt="Camisa Casual">
+      <h3>Camisa Polo Masculina Básica de Algodão Bamborra</h3>
+      <p>R$ 80,00</p>
+      <button>Ver Detalhes</button>
+    </div>
+
+    <div class="produto">
+      <img src="br-11134207-7r98q-lmnwa9afqtyj41.jpg" alt="Vestido Floral">
+      <h3>Camisa Jeans Slim Manga Curta</h3>
+      <p>R$ 130,00</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="produto">
+      <img src="D_NQ_NP_705193-MLB45385067536_032021-W.jpg" alt="Jaqueta Jeans">
+      <h3>Casaco Social Masculino</h3>
+      <p>R$ 170,00</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="produto">
+      <img src="KMQ-0002-006_zoom3.webp" alt="Tênis Esportivo">
+      <h3>Tênis Casual Feminino</h3>
+      <p>R$ 250,00</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="produto">
+      <img src="bolsa-feminina-elegante-de-mao-transversal-com-pompom_197619.jpg" alt="Bolsa Feminina">
+      <h3>Bolsa Feminina</h3>
+      <p>R$ 160,00</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="produto">
+      <img src="bone-1989-new-york-casual-estiloso-bone-gatogeek-344683_1200x1200.jpg" alt="Boné Estiloso">
+      <h3>Boné Estiloso</h3>
+      <p>R$ 50,00</p>
+      <button>Comprar</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 - Loja de Roupas | WhatsApp: (22) 93542-7890
+  </footer>
+</body>
+</html>
